@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Create account | TaskFlow</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body class="auth-page">
+  <a class="brand auth-brand" href="index.html"><span class="brand-mark">T</span> taskflow</a>
+  <main class="auth-shell"><div class="auth-decoration"><div class="eyebrow"><span class="pulse-dot"></span> A FRESH START</div><h1>Build your<br><span class="gradient-text">better routine.</span></h1><p>Create your workspace and bring all your to-dos into one calm, organized place.</p><div class="auth-decoration-card"><span>✦</span><b>Make room for meaningful work.</b><small>Plan your day with purpose.</small></div></div>
+    <section class="auth-card"><div class="auth-card-top"><span class="auth-icon">＋</span><span class="muted-label">GET STARTED</span></div><h2>Create account</h2><p class="muted">It only takes a moment to get started.</p>
+      <form id="registerForm" class="form-stack">
+        <label>Your name<input type="text" id="registerName" placeholder="e.g. Alex Morgan" autocomplete="name" required maxlength="40"></label>
+        <label>Email address<input type="email" id="registerEmail" placeholder="you@example.com" autocomplete="email" required></label>
+        <label>Password<input type="password" id="registerPassword" placeholder="At least 6 characters" autocomplete="new-password" required minlength="6"></label>
+        <p class="form-message" id="registerMessage" aria-live="polite"></p>
+        <button class="btn btn-primary btn-full" type="submit">Create my workspace <span>↗</span></button>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+      <a class="back-link" href="index.html">← Back to home</a>
+    </section>
+  </main>
+  <script src="js/auth.js"></script>
+</body></html>

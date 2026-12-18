@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Log in | TaskFlow</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body class="auth-page">
+  <a class="brand auth-brand" href="index.html"><span class="brand-mark">T</span> taskflow</a>
+  <main class="auth-shell"><div class="auth-decoration"><div class="eyebrow"><span class="pulse-dot"></span> WELCOME BACK</div><h1>Pick up where<br><span class="gradient-text">you left off.</span></h1><p>Your goals are waiting. Sign in and make progress, one task at a time.</p><div class="auth-decoration-card"><span>✦</span><b>Small steps lead to big things.</b><small>Keep your focus on what matters.</small></div></div>
+    <section class="auth-card"><div class="auth-card-top"><span class="auth-icon">↗</span><span class="muted-label">YOUR PERSONAL WORKSPACE</span></div><h2>Welcome back</h2><p class="muted">Enter your details to access your tasks.</p>
+      <form id="loginForm" class="form-stack">
+        <label>Email address<input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" required></label>
+        <label>Password<input type="password" id="loginPassword" placeholder="Enter your password" autocomplete="current-password" required minlength="6"></label>
+        <p class="form-message" id="loginMessage" aria-live="polite"></p>
+        <button class="btn btn-primary btn-full" type="submit">Log in <span>↗</span></button>
+      </form>
+      <p class="auth-switch">New to TaskFlow? <a href="register.html">Create an account</a></p>
+      <a class="back-link" href="index.html">← Back to home</a>
+    </section>
+  </main>
+  <script src="js/auth.js"></script>
+</body></html>
